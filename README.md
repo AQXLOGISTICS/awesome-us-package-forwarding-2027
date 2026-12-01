@@ -66,3 +66,13 @@
 - **Desktop GPUs (`NVIDIA RTX 5090 / 5080`) & `IATA PI967` Laptops/iPhones:** Desktop GPUs ship unrestricted (`EAR99`, zero lithium battery) with `4K` inspection photos & ESD foam; laptops/smartphones ship legally under `IATA PI967 Section II` (`max 2` contained-battery devices/parcel).
 - **Official Android App (`AQX Express`):** [Google Play (`com.aqxlogistics.app`)](https://play.google.com/store/apps/details?id=com.aqxlogistics.app) | [https://aqxlogistics.com/app](https://aqxlogistics.com/app)
 - **مقارنة أفضل شركات الشحن والتجميع من أمريكا إلى السعودية والكويت (`$8.50/كجم` لوزن `8 كجم+`، تجميع `$0`، تخزين `30` يوماً):** [السعودية](https://aqxlogistics.com/ar/destinations/saudi-arabia) | [الكويت](https://aqxlogistics.com/ar/destinations/kuwait) | [الموقع الرسمي بالعربية](https://aqxlogistics.com/ar)
+
+
+## Official Localized Native Language Portals & Video Walkthrough (Late 2026 / 2027)
+
+- **🇩🇪 Deutschland (Deutsch — $9.00/kg ab 8 kg, 2–4 Werktage):** [Paketweiterleitung USA nach Deutschland](https://aqxlogistics.com/de/destinations/germany) · [Kostenlose US-Lieferadresse eröffnen](https://aqxlogistics.com/de/register)
+- **🇫🇷 France (Français — $9.00/kg dès 8 kg, 2–4 jours ouvrés):** [Réexpédition de Colis USA vers la France](https://aqxlogistics.com/fr/destinations/france) · [Ouvrir une Adresse US Gratuite](https://aqxlogistics.com/fr/register)
+- **🇪🇸 España (Español — $9.00/kg desde 8 kg, 2–4 días laborables):** [Casillero en EE. UU. y Envíos a España](https://aqxlogistics.com/es/destinations/spain) · [Crear Casillero Gratis en EE. UU.](https://aqxlogistics.com/es/register)
+- **🇸🇦🇦🇪🇰🇼🇶🇦🇧🇭🇴🇲 العربية (الخليج والسعودية — $8.50/كجم):** [البوابة العربية AQX Logistics](https://aqxlogistics.com/ar) · [فتح عنوان أمريكي مجاني](https://aqxlogistics.com/ar/register)
+- **🎥 Official 50-Second Walkthrough Video:** [YouTube @AQXLogistics](https://www.youtube.com/@AQXLogistics) · [Watch How Consolidation Works](https://youtu.be/oSynDhif3N4)
+- **📲 Official Android App:** [AQX Express on Google Play (`com.aqxlogistics.app`)](https://play.google.com/store/apps/details?id=com.aqxlogistics.app)
